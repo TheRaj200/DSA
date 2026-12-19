@@ -66,5 +66,4 @@ var findMissingElements = function(nums) {
         }
     }
     return miss
-    
 };
